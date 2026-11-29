@@ -41,3 +41,5 @@ h1{font-size:var(--text-h1)}h2{font-size:var(--text-h2)}p{line-height:var(--lead
 @media(max-width:1023px){.v2-header .v2-nav,.v2-header .v2-contact{display:none}.v2-header .menu-toggle{display:inline-flex}}
 @media(max-width:767px){.v2-header .header-row{gap:12px}.v2-header .header-actions{gap:4px}.brand-logo{max-width:126px}.brand-logo img{height:44px}.v2-footer-grid{grid-template-columns:1fr 1fr;gap:24px}.v2-footer-grid>div:first-child{grid-column:1/-1}.v2-footer-bottom{flex-direction:column;gap:8px}.v2-footer{padding:32px 0 20px}input,select,textarea{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.v2-mobile-menu[open]{animation:none}}
+
+.v2-contact{white-space:normal;text-align:center}.v2-header{padding-top:env(safe-area-inset-top);height:calc(var(--header-height) + env(safe-area-inset-top))}.v2-mobile-menu{padding-top:max(16px,env(safe-area-inset-top))}.v2-footer a{overflow-wrap:anywhere}
