@@ -18,3 +18,52 @@
 
 /* District map */
 .property-map-block{margin:16px 0 12px;min-width:0}.property-map-frame{position:relative;isolation:isolate;overflow:hidden;border:1px solid var(--color-border);border-radius:var(--radius-md);background:var(--color-secondary)}#property-map{height:clamp(220px,30vw,320px);width:100%;z-index:0;touch-action:pan-y}#property-map:not(.is-interactive) .leaflet-container,#property-map:not(.is-interactive){touch-action:pan-y}#property-map.is-interactive{touch-action:none}.property-map-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:var(--color-secondary);color:var(--color-primary);z-index:2}.property-map-placeholder[hidden],.property-map-controls [hidden],.property-map-note[hidden]{display:none!important}.property-map-placeholder svg{width:34px;height:34px}.property-map-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:8px}.property-map-controls button,.property-map-controls a{min-height:44px;display:inline-flex;align-items:center;gap:6px;color:var(--color-primary);font-size:13px;font-weight:600;background:transparent;border:0;padding:6px 0}.property-map-controls button[aria-pressed=true]{text-decoration:underline}.property-map-block .property-map-note{font-size:12px;color:var(--color-muted);line-height:1.5;margin:2px 0 8px}.property-map-frame .leaflet-control-attribution{font-size:10px;background:rgba(255,255,255,.9);color:#30352e}.property-map-frame .leaflet-control-attribution a{color:#344b55}.property-map-frame .leaflet-control-zoom a{color:#59634D;background:#fff}.property-map-frame .leaflet-control-zoom{border:1px solid #c6c9bd}.property-map-frame .leaflet-control-zoom a{width:34px;height:34px;line-height:34px}.property-map-frame .leaflet-container{font-family:inherit}.property-map-frame .leaflet-container img.leaflet-tile{max-width:none!important;max-height:none!important}
+
+/* Desktop property composition. Existing mobile and tablet rules are untouched. */
+.property-desktop-price,.property-desktop-summary{display:none}
+@media(min-width:1024px){
+.v2-property{max-width:1200px;padding-block:20px 44px}
+#property-view{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr);grid-template-rows:auto auto auto auto auto;column-gap:28px;row-gap:20px;align-items:start}
+#property-view>.property-crumbs{grid-column:1/-1;grid-row:1;margin:0}
+#property-view>.property-heading{grid-column:1/-1;grid-row:2;margin:0;align-items:center}
+.property-heading h1{font-size:clamp(38px,3.6vw,44px);margin:0 0 6px}
+.property-heading-price{display:none}
+#property-view>.property-gallery{grid-column:1;grid-row:3;grid-template-columns:minmax(0,1fr) 112px;gap:8px;margin:0;align-items:stretch}
+.property-photo-stage{aspect-ratio:16/10;max-height:440px}
+.property-thumbs{display:flex;flex-direction:column;gap:6px;min-height:0;max-height:100%;height:0;min-height:100%;overflow-y:auto}
+.property-thumbs button{flex:0 0 auto;min-height:0;height:auto;aspect-ratio:16/10}
+.property-thumbs img{height:100%;aspect-ratio:auto}
+.property-columns,.property-content{display:contents}
+.property-desktop-contact{grid-column:2;grid-row:3;position:sticky;top:calc(var(--header-height) + 16px);align-self:start;padding:24px;min-width:0;box-shadow:var(--shadow-card)}
+.property-desktop-price{display:block;font-size:clamp(28px,3vw,36px);font-weight:700;line-height:1.2;letter-spacing:-.035em}
+.property-desktop-summary{display:block;font-size:13px;color:var(--color-muted);margin:12px 0 18px;padding-bottom:18px;border-bottom:1px solid var(--color-border)}
+.property-desktop-contact h2{font-size:25px;margin:0 0 8px}
+.property-desktop-contact .property-muted{font-size:13px;margin:0 0 16px}
+.property-content>.property-section:not(.property-location-section){grid-column:1;margin:0;padding:0 0 16px;min-width:0}
+.property-content>.property-section:nth-child(1){grid-row:4}
+.property-content>.property-section:nth-child(2){grid-row:5}
+.property-content>#property-terms-section{grid-row:6}
+.property-content>.property-location-section{grid-column:2;grid-row:4 / 7;margin:0;padding:0 0 16px;min-width:0}
+.property-section h2{font-size:28px;margin:0 0 12px}
+.property-section p{font-size:14px;margin:12px 0 0}
+.property-facts-v2{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;padding:9px 0;border:0;border-bottom:1px solid var(--color-border)}
+.property-facts-v2>div{display:grid;grid-template-columns:22px auto;grid-template-rows:auto auto;column-gap:8px;align-items:center;text-align:left;padding:4px 0}
+.property-facts-v2>div>svg{grid-column:1;grid-row:1/3;width:20px;height:20px;margin:0}
+.property-facts-v2 dd{grid-column:2;grid-row:1;font-size:15px}
+.property-facts-v2 dt{grid-column:2;grid-row:2;margin:0;font-size:11px}
+.property-features{gap:10px 16px}.property-features svg{width:19px;height:19px;flex-basis:19px}
+.property-terms>div{padding:8px 0}
+#property-map{height:220px}
+.property-map-block{margin:12px 0 6px}
+.property-map-block .property-map-note{font-size:11px}
+.property-location-section .home-text-link{min-height:36px;font-size:13px}
+#property-view>.property-similar{grid-column:1/-1;grid-row:7;margin:10px 0 0}
+.property-similar .home-section-head{margin-bottom:16px}
+.property-similar h2{font-size:34px}
+.property-similar-grid{gap:16px}
+.property-similar .v2-card-photo img{aspect-ratio:16/9;max-height:200px}
+.property-similar .v2-card-body{padding:12px 14px}
+.property-similar .v2-card-body h3{font-size:15px;margin-bottom:8px}
+.property-similar .v2-card-facts{margin-bottom:8px}
+.property-similar .v2-card-bottom{padding-top:8px}
+}
