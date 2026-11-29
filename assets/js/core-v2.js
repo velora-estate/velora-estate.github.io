@@ -1,0 +1,18 @@
+/* Shared v2 data and cards; no dependency on legacy schema. */
+(()=>{'use strict';
+const key='velora:favorites:v1', validId=/^[RS]0[1-4]$/;
+const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const types={studio:'Студия',apartment:'Квартира',penthouse:'Пентхаус',villa:'Вилла'};
+const heart='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/></svg>';
+let memory=[];
+function favorites(){try{const v=JSON.parse(localStorage.getItem(key)||'[]');if(Array.isArray(v))memory=[...new Set(v.filter(x=>typeof x==='string'&&validId.test(x)))];}catch{}return [...memory];}
+function setFavorites(ids){memory=[...new Set(ids.filter(x=>validId.test(x)))];try{localStorage.setItem(key,JSON.stringify(memory))}catch{}sync();document.dispatchEvent(new CustomEvent('velora:favorites',{detail:[...memory]}));}
+function sync(){const f=favorites();document.querySelectorAll('.favs-count').forEach(e=>e.textContent=f.length);document.querySelectorAll('[data-v2-fav]').forEach(b=>{const on=f.includes(b.dataset.v2Fav);b.setAttribute('aria-pressed',String(on));b.setAttribute('aria-label',on?'Удалить из избранного':'В избранное');});}
+function price(p){return '$'+new Intl.NumberFormat('ru-RU',{maximumFractionDigits:0}).format(p.price)+(p.deal==='rent'?'/мес':'');}
+function card(p){const id=escape(p.id),url='property.html?id='+encodeURIComponent(p.id),on=favorites().includes(p.id);return '<article class="v2-property-card"><div class="v2-card-photo"><a href="'+url+'"><img src="'+escape(p.cover)+'" alt="'+escape(p.title)+'" loading="lazy" decoding="async"></a><span class="v2-card-deal">'+(p.deal==='rent'?'Аренда':'Продажа')+'</span><button type="button" class="v2-card-heart" data-v2-fav="'+id+'" aria-label="'+(on?'Удалить из избранного':'В избранное')+'" aria-pressed="'+on+'">'+heart+'</button></div><div class="v2-card-body"><p class="v2-card-district">'+escape(p.district)+'</p><h3><a href="'+url+'">'+escape(p.title)+'</a></h3><div class="v2-card-facts"><span>'+escape(p.areaM2)+' м²</span><span>'+ (p.bedrooms===0?'Студия':escape(p.bedrooms)+' сп.')+'</span>'+(p.floor!=null?'<span>'+escape(p.floor)+'/'+escape(p.totalFloors)+' эт.</span>':'<span>'+escape(p.totalFloors)+' этажа</span>')+'</div><div class="v2-card-bottom"><strong>'+price(p)+'</strong><a href="'+url+'" aria-label="Открыть '+escape(p.title)+'">↗</a></div></div></article>';}
+let dataPromise;function load(){return dataPromise??=(fetch('data/demo-properties.json').then(r=>{if(!r.ok)throw Error('catalog '+r.status);return r.json()}).then(data=>{if(!Array.isArray(data))throw Error('Invalid catalog');return data;}));}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-v2-fav]');if(!b)return;const id=b.dataset.v2Fav;if(!validId.test(id))return;const f=favorites();setFavorites(f.includes(id)?f.filter(x=>x!==id):[...f,id]);});
+window.addEventListener('storage',e=>{if(e.key===key){sync();document.dispatchEvent(new CustomEvent('velora:favorites',{detail:favorites()}));}});
+document.addEventListener('error',e=>{const im=e.target;if(im instanceof HTMLImageElement&&im.closest('.v2-card-photo')&&!im.dataset.failed){im.dataset.failed='true';im.removeAttribute('src');im.classList.add('v2-photo-missing');}},true);
+window.Velora={load,card,price,types,escape,favorites,setFavorites,sync};sync();
+})();
