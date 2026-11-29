@@ -1,6 +1,6 @@
 (()=>{'use strict';
-const media=matchMedia('(min-width:1024px) and (pointer:fine)'), enhanced=new Map();let opened=null,serial=0;
-function close(restore=false){if(!opened)return;const x=opened;opened=null;x.list.hidden=true;x.btn.setAttribute('aria-expanded','false');if(restore)x.btn.focus({preventScroll:true});}
+const media=matchMedia('(min-width:768px) and (any-pointer:fine)'), enhanced=new Map();let opened=null,serial=0;
+function close(restore=false){if(!opened)return;const x=opened;opened=null;x.list.hidden=true;x.btn.setAttribute('aria-expanded','false');x.btn.removeAttribute('aria-activedescendant');if(restore)x.btn.focus({preventScroll:true});}
 function sync(x){const s=x.select,o=s.options[s.selectedIndex];x.value.textContent=o?o.textContent:'';x.btn.disabled=s.disabled;x.btn.setAttribute('aria-label',(x.label?x.label+': ':'')+x.value.textContent);if(opened===x)paint(x);}
 function paint(x){x.list.replaceChildren();Array.from(x.select.options).forEach((o,i)=>{const b=document.createElement('div');b.id=x.list.id+'-'+i;b.setAttribute('role','option');b.setAttribute('aria-selected',String(i===x.select.selectedIndex));b.setAttribute('aria-disabled',String(o.disabled||o.parentElement.disabled===true));b.dataset.index=i;b.textContent=o.textContent;x.list.append(b);});}
 function position(x){const r=x.btn.getBoundingClientRect();const below=innerHeight-r.bottom-8,above=r.top-8;const up=below<220&&above>below;const height=Math.max(72,Math.min(320,up?above:below));Object.assign(x.list.style,{left:r.left+'px',width:r.width+'px',maxHeight:height+'px',top:up?'auto':r.bottom+5+'px',bottom:up?innerHeight-r.top+5+'px':'auto'});}
