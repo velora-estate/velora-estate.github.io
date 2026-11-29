@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /property.html
 Disallow: /data/
-Sitemap: https://velora-estate.github.io/sitemap.xml
+# HTML pages use noindex; crawlers must be able to read it.
