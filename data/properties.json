@@ -13,8 +13,8 @@
     "pets": false,
     "sea": true,
     "featured": true,
-    "description": "Продуманное пространство в районе новый бульвар. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе новый бульвар. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -27,8 +27,8 @@
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-002",
@@ -44,8 +44,8 @@
     "pets": true,
     "sea": true,
     "featured": true,
-    "description": "Продуманное пространство в районе аллея героев. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе аллея героев. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -59,8 +59,8 @@
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-003",
@@ -76,8 +76,8 @@
     "pets": true,
     "sea": false,
     "featured": false,
-    "description": "Продуманное пространство в районе багратиони. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе багратиони. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -90,8 +90,8 @@
       "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Стоимость и параметры приведены для демонстрации.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Условия сделки уточняются индивидуально.",
+    "condition_en": "Transaction terms are subject to confirmation."
   },
   {
     "id": "VL-004",
@@ -107,8 +107,8 @@
     "pets": false,
     "sea": true,
     "featured": false,
-    "description": "Продуманное пространство в районе старый батуми. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе старый батуми. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -123,8 +123,8 @@
       "https://images.unsplash.com/photo-1600576752355-35792bedcfea?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-005",
@@ -140,8 +140,8 @@
     "pets": true,
     "sea": true,
     "featured": true,
-    "description": "Продуманное пространство в районе гонио. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе гонио. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -154,8 +154,8 @@
       "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-006",
@@ -171,8 +171,8 @@
     "pets": true,
     "sea": true,
     "featured": false,
-    "description": "Продуманное пространство в районе аэропорт. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе аэропорт. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -186,8 +186,8 @@
       "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Стоимость и параметры приведены для демонстрации.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Условия сделки уточняются индивидуально.",
+    "condition_en": "Transaction terms are subject to confirmation."
   },
   {
     "id": "VL-007",
@@ -203,8 +203,8 @@
     "pets": false,
     "sea": false,
     "featured": false,
-    "description": "Продуманное пространство в районе руставели. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе руставели. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -217,8 +217,8 @@
       "https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600576752447-4e6b26af3d73?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-008",
@@ -234,8 +234,8 @@
     "pets": true,
     "sea": true,
     "featured": false,
-    "description": "Продуманное пространство в районе махинджаури. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе махинджаури. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -249,8 +249,8 @@
       "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-009",
@@ -266,8 +266,8 @@
     "pets": true,
     "sea": true,
     "featured": false,
-    "description": "Продуманное пространство в районе новый бульвар. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе новый бульвар. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -280,8 +280,8 @@
       "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-010",
@@ -297,8 +297,8 @@
     "pets": false,
     "sea": true,
     "featured": false,
-    "description": "Продуманное пространство в районе аллея героев. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе аллея героев. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -312,8 +312,8 @@
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-011",
@@ -329,8 +329,8 @@
     "pets": true,
     "sea": false,
     "featured": true,
-    "description": "Продуманное пространство в районе багратиони. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе багратиони. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -343,8 +343,8 @@
       "https://images.unsplash.com/photo-1600576752447-4e6b26af3d73?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Стоимость и параметры приведены для демонстрации.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Условия сделки уточняются индивидуально.",
+    "condition_en": "Transaction terms are subject to confirmation."
   },
   {
     "id": "VL-012",
@@ -360,8 +360,8 @@
     "pets": true,
     "sea": true,
     "featured": false,
-    "description": "Продуманное пространство в районе старый батуми. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе старый батуми. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -376,8 +376,8 @@
       "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-013",
@@ -393,8 +393,8 @@
     "pets": false,
     "sea": true,
     "featured": false,
-    "description": "Продуманное пространство в районе гонио. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе гонио. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -407,8 +407,8 @@
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-014",
@@ -424,8 +424,8 @@
     "pets": true,
     "sea": true,
     "featured": false,
-    "description": "Продуманное пространство в районе аэропорт. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе аэропорт. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -439,8 +439,8 @@
       "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Стоимость и параметры приведены для демонстрации.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Условия сделки уточняются индивидуально.",
+    "condition_en": "Transaction terms are subject to confirmation."
   },
   {
     "id": "VL-015",
@@ -456,8 +456,8 @@
     "pets": true,
     "sea": false,
     "featured": false,
-    "description": "Продуманное пространство в районе руставели. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе руставели. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -470,8 +470,8 @@
       "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-016",
@@ -487,8 +487,8 @@
     "pets": false,
     "sea": true,
     "featured": true,
-    "description": "Продуманное пространство в районе махинджаури. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе махинджаури. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -503,8 +503,8 @@
       "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600576752355-35792bedcfea?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-017",
@@ -520,8 +520,8 @@
     "pets": true,
     "sea": true,
     "featured": false,
-    "description": "Продуманное пространство в районе новый бульвар. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе новый бульвар. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -534,8 +534,8 @@
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-018",
@@ -551,8 +551,8 @@
     "pets": true,
     "sea": true,
     "featured": false,
-    "description": "Продуманное пространство в районе аллея героев. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе аллея героев. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -566,8 +566,8 @@
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-019",
@@ -583,8 +583,8 @@
     "pets": false,
     "sea": false,
     "featured": false,
-    "description": "Продуманное пространство в районе багратиони. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе багратиони. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -597,8 +597,8 @@
       "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Стоимость и параметры приведены для демонстрации.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Условия сделки уточняются индивидуально.",
+    "condition_en": "Transaction terms are subject to confirmation."
   },
   {
     "id": "VL-020",
@@ -614,8 +614,8 @@
     "pets": true,
     "sea": true,
     "featured": false,
-    "description": "Продуманное пространство в районе старый батуми. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе старый батуми. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -629,8 +629,8 @@
       "https://images.unsplash.com/photo-1600576752355-35792bedcfea?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-021",
@@ -646,8 +646,8 @@
     "pets": true,
     "sea": true,
     "featured": true,
-    "description": "Продуманное пространство в районе гонио. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе гонио. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -660,8 +660,8 @@
       "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-022",
@@ -677,8 +677,8 @@
     "pets": false,
     "sea": true,
     "featured": false,
-    "description": "Продуманное пространство в районе аэропорт. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе аэропорт. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -692,8 +692,8 @@
       "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Стоимость и параметры приведены для демонстрации.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Условия сделки уточняются индивидуально.",
+    "condition_en": "Transaction terms are subject to confirmation."
   },
   {
     "id": "VL-023",
@@ -709,8 +709,8 @@
     "pets": true,
     "sea": false,
     "featured": false,
-    "description": "Продуманное пространство в районе руставели. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе руставели. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -724,8 +724,8 @@
       "https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600576752447-4e6b26af3d73?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   },
   {
     "id": "VL-024",
@@ -741,8 +741,8 @@
     "pets": true,
     "sea": true,
     "featured": false,
-    "description": "Продуманное пространство в районе махинджаури. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка. Демонстрационная карточка, не является реальным объявлением.",
-    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character. Demo listing only, not a real property offer.",
+    "description": "Продуманное пространство в районе махинджаури. Панорамное остекление, естественный свет, спокойная палитра и удобная планировка.",
+    "description_en": "A thoughtfully planned space with natural light, considered details and a calm architectural character.",
     "amenities": [
       "Балкон",
       "Кондиционер",
@@ -756,7 +756,7 @@
       "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=82",
       "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1100&q=82"
     ],
-    "conditions": "Условия аренды приведены для демонстрации. Срок и депозит обсуждаются индивидуально.",
-    "condition_en": "Sample terms for presentation purposes only."
+    "conditions": "Срок и депозит уточняются индивидуально.",
+    "condition_en": "Rental duration and deposit are subject to confirmation."
   }
 ]
