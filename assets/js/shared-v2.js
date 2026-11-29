@@ -1,0 +1,15 @@
+/* Shared navigation; independent of legacy catalog runtime. */
+(()=>{'use strict';
+const menu=document.getElementById('mobile-menu'), toggle=document.getElementById('menu-toggle');
+let previousFocus=null,previousOverflow='',previousY=0;
+function openMenu(){if(!menu||menu.open)return;previousFocus=document.activeElement;previousOverflow=document.body.style.overflow;previousY=window.scrollY;menu.showModal();document.body.style.overflow='hidden';toggle.setAttribute('aria-expanded','true');menu.querySelector('[data-menu-close]')?.focus();}
+function closeMenu(){if(menu?.open)menu.close();}
+toggle?.addEventListener('click',openMenu);
+menu?.querySelector('[data-menu-close]')?.addEventListener('click',closeMenu);
+menu?.addEventListener('click',e=>{if(e.target===menu){const r=menu.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeMenu();}else if(e.target.closest('a'))closeMenu();});
+menu?.addEventListener('close',()=>{document.body.style.overflow=previousOverflow;toggle?.setAttribute('aria-expanded','false');previousFocus?.focus({preventScroll:true});});
+const mobile=matchMedia('(max-width:1023px)');mobile.addEventListener?.('change',e=>{if(!e.matches)closeMenu();});
+const current=new URL(location.href);
+document.querySelectorAll('.v2-nav a, .v2-mobile-menu nav a').forEach(a=>{const target=new URL(a.href);if(target.pathname===current.pathname&&target.search===current.search&&!target.hash)a.setAttribute('aria-current','page');else if(current.pathname.endsWith('/')&&target.pathname.endsWith('/index.html'))a.setAttribute('aria-current','page');});
+fetch('data/config.json').then(r=>{if(!r.ok)throw Error('config');return r.json()}).then(c=>{const d=c.developer||{};if(d.whatsapp)document.querySelectorAll('[data-contact-link]').forEach(a=>a.href=d.whatsapp);if(d.portfolio)document.querySelectorAll('[data-portfolio-link]').forEach(a=>a.href=d.portfolio);}).catch(()=>{});
+})();
