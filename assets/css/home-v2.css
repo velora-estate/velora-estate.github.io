@@ -22,3 +22,6 @@
 @media(max-width:767px){.home-hero-shade{background:linear-gradient(90deg,rgba(15,21,18,.74) 0%,rgba(15,21,18,.60) 48%,rgba(15,21,18,.32) 100%),linear-gradient(0deg,rgba(15,21,18,.16),transparent 42%)}.home-hero-copy p{max-width:340px}.home-hero h1{line-height:1.02}}
 
 .home-category>div>span{display:flex;align-items:center;justify-content:space-between;gap:6px}.home-category .v2-arrow{color:var(--color-primary);width:17px;height:17px}.home-category h3{margin-bottom:6px}.home-category:focus-visible{outline-offset:3px}.home-text-link{gap:6px}.home-text-link .v2-arrow{flex-shrink:0}@media(max-width:767px){.home-section-head .home-text-link{min-height:40px}.home-category>div{padding:12px}.home-category>div>span{font-size:12px}}
+
+/* Contacts anchor: actual sticky header offset is calculated by shared navigation. */
+#contacts{scroll-margin-top:calc(var(--header-height) + 8px)}
