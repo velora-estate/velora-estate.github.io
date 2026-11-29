@@ -2,7 +2,7 @@
 const V=window.Velora,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const featureLabels={sea_view:'Вид на море',balcony:'Балкон',furnished:'Мебель',ac:'Кондиционер',washer:'Стиральная машина',parking:'Парковка',terrace:'Терраса',garden:'Сад',pool:'Бассейн'};
 const labelMap={moveIn:'Заселение',duration:'Срок аренды',adults:'Взрослых',children:'Детей',pets:'Животные',petDetails:'Вид и количество животных',purpose:'Цель покупки',budget:'Бюджет, $',timeline:'Срок покупки',payment:'Способ оплаты',wishes:'Пожелания',comment:'Комментарий'};
-const lowRes=new Set(['rent/R01/02.webp','rent/R01/03.webp','rent/R02/03.webp','sale/S01/02.webp','sale/S01/03.webp'].map(p=>'assets/images/properties/'+p));
+const lowRes=new Set();
 const box=$('#property-lightbox'),form=$('#property-form');let p,index=0,returnFocus=null,overflow='',wa='https://wa.me/995568997063',touchStart=null;
 const set=(id,value)=>$(id).textContent=value;
 const select=(name,label,values)=>'<label>'+label+'<select name="'+name+'"><option value="">Не указано</option>'+values.map(x=>'<option>'+x+'</option>').join('')+'</select></label>';
