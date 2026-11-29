@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /property.html
+Disallow: /data/
+Sitemap: https://velora-estate.github.io/sitemap.xml
