@@ -62,3 +62,6 @@ html[data-input-mode="pointer"] :focus-within{outline:none!important}
 html[data-input-mode="pointer"] input:focus-visible+span{outline:none!important}
 @media(pointer:coarse){html:not([data-input-mode="keyboard"]) :focus,html:not([data-input-mode="keyboard"]) :focus-visible{outline:none!important;box-shadow:none!important}html:not([data-input-mode="keyboard"]) :focus-within,html:not([data-input-mode="keyboard"]) input:focus-visible+span{outline:none!important}}
 button,a,input,select,textarea,label,summary{-webkit-tap-highlight-color:transparent}
+
+/* Consistent vector navigation icons, independent of emoji fonts. */
+.v2-arrow{display:inline-block;width:18px;height:18px;flex:0 0 18px;vertical-align:middle}.v2-contact .v2-arrow{width:18px;height:18px;margin-left:4px}.gallery-expand .v2-arrow{width:22px;height:22px}.v2-card-bottom .v2-arrow{width:20px;height:20px}.home-text-link .v2-arrow{margin-left:2px}
