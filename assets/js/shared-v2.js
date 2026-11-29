@@ -1,5 +1,11 @@
 /* Shared navigation; independent of legacy catalog runtime. */
 (()=>{'use strict';
+const root=document.documentElement;
+const pointerMode=()=>{root.dataset.inputMode='pointer';};
+document.addEventListener('pointerdown',pointerMode,{capture:true,passive:true});
+document.addEventListener('touchstart',pointerMode,{capture:true,passive:true});
+document.addEventListener('keydown',e=>{if(e.key==='Tab')root.dataset.inputMode='keyboard';},{capture:true});
+
 const menu=document.getElementById('mobile-menu'), toggle=document.getElementById('menu-toggle');
 let previousFocus=null,previousOverflow='';
 function openMenu(){if(!menu||menu.open)return;previousFocus=document.activeElement;previousOverflow=document.body.style.overflow;menu.showModal();document.body.style.overflow='hidden';toggle.setAttribute('aria-expanded','true');if(!matchMedia('(pointer:coarse)').matches)menu.querySelector('[data-menu-close]')?.focus({preventScroll:true});else menu.focus({preventScroll:true});}

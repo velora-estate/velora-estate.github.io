@@ -54,3 +54,11 @@ html{background:var(--color-footer)}body{min-height:100vh;min-height:100dvh;disp
 
 /* Compact right-side mobile drawer */
 @media(max-width:1023px){.v2-mobile-menu{inset:0 0 0 auto;margin:0 0 0 auto;width:75vw;max-width:420px;height:100dvh;max-height:100dvh;padding-inline:clamp(16px,5vw,24px)}.v2-mobile-menu[open]{gap:20px}.v2-menu-top{min-height:56px}.v2-menu-top .brand-logo{width:126px;max-width:126px}.v2-mobile-menu nav a{min-height:54px;font-size:18px}.v2-menu-bottom{display:none}}
+
+/* Touch/pointer interaction must not leave persistent focus rings.
+   Keyboard navigation retains visible focus for accessibility. */
+html[data-input-mode="pointer"] :focus,html[data-input-mode="pointer"] :focus-visible{outline:none!important;box-shadow:none!important}
+html[data-input-mode="pointer"] :focus-within{outline:none!important}
+html[data-input-mode="pointer"] input:focus-visible+span{outline:none!important}
+@media(pointer:coarse){html:not([data-input-mode="keyboard"]) :focus,html:not([data-input-mode="keyboard"]) :focus-visible{outline:none!important;box-shadow:none!important}html:not([data-input-mode="keyboard"]) :focus-within,html:not([data-input-mode="keyboard"]) input:focus-visible+span{outline:none!important}}
+button,a,input,select,textarea,label,summary{-webkit-tap-highlight-color:transparent}
