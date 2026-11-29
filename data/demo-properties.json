@@ -1,0 +1,299 @@
+[
+  {
+    "id": "R01",
+    "deal": "rent",
+    "title": "Студия у моря",
+    "demo": true,
+    "cover": "assets/images/properties/rent/R01/01.webp",
+    "images": [
+      "assets/images/properties/rent/R01/01.webp",
+      "assets/images/properties/rent/R01/02.webp",
+      "assets/images/properties/rent/R01/03.webp"
+    ],
+    "type": "studio",
+    "city": "Батуми",
+    "district": "Новый бульвар",
+    "price": 450,
+    "currency": "USD",
+    "pricePeriod": "month",
+    "areaM2": 32,
+    "bedrooms": 0,
+    "floor": 16,
+    "totalFloors": 30,
+    "features": [
+      "sea_view",
+      "balcony",
+      "furnished",
+      "ac"
+    ],
+    "description": "Компактная студия с кухонной зоной и балконом.",
+    "landAreaM2": null,
+    "rentalTerms": {
+      "minMonths": 3,
+      "depositMonths": 1,
+      "pets": "by_agreement",
+      "children": "by_agreement"
+    },
+    "source": "synthetic",
+    "availability": "unverified",
+    "isFeatured": true
+  },
+  {
+    "id": "R02",
+    "deal": "rent",
+    "title": "Квартира с одной спальней",
+    "demo": true,
+    "cover": "assets/images/properties/rent/R02/01.webp",
+    "images": [
+      "assets/images/properties/rent/R02/01.webp",
+      "assets/images/properties/rent/R02/02.webp",
+      "assets/images/properties/rent/R02/03.webp"
+    ],
+    "type": "apartment",
+    "city": "Батуми",
+    "district": "Руставели",
+    "price": 650,
+    "currency": "USD",
+    "pricePeriod": "month",
+    "areaM2": 48,
+    "bedrooms": 1,
+    "floor": 8,
+    "totalFloors": 18,
+    "features": [
+      "sea_view",
+      "balcony",
+      "furnished",
+      "ac",
+      "washer"
+    ],
+    "description": "Квартира с отдельной спальней и оборудованной кухней.",
+    "landAreaM2": null,
+    "rentalTerms": {
+      "minMonths": 6,
+      "depositMonths": 1,
+      "pets": "by_agreement",
+      "children": "by_agreement"
+    },
+    "source": "synthetic",
+    "availability": "unverified",
+    "isFeatured": true
+  },
+  {
+    "id": "R03",
+    "deal": "rent",
+    "title": "Семейная квартира",
+    "demo": true,
+    "cover": "assets/images/properties/rent/R03/01.webp",
+    "images": [
+      "assets/images/properties/rent/R03/01.webp",
+      "assets/images/properties/rent/R03/02.webp",
+      "assets/images/properties/rent/R03/03.webp"
+    ],
+    "type": "apartment",
+    "city": "Батуми",
+    "district": "Горгиладзе",
+    "price": 900,
+    "currency": "USD",
+    "pricePeriod": "month",
+    "areaM2": 82,
+    "bedrooms": 2,
+    "floor": 7,
+    "totalFloors": 12,
+    "features": [
+      "furnished",
+      "ac",
+      "washer",
+      "balcony",
+      "parking"
+    ],
+    "description": "Просторная квартира с двумя спальнями и общей гостиной.",
+    "landAreaM2": null,
+    "rentalTerms": {
+      "minMonths": 6,
+      "depositMonths": 1,
+      "pets": "by_agreement",
+      "children": "by_agreement"
+    },
+    "source": "synthetic",
+    "availability": "unverified",
+    "isFeatured": true
+  },
+  {
+    "id": "R04",
+    "deal": "rent",
+    "title": "Апартаменты с террасой",
+    "demo": true,
+    "cover": "assets/images/properties/rent/R04/01.webp",
+    "images": [
+      "assets/images/properties/rent/R04/01.webp",
+      "assets/images/properties/rent/R04/02.webp",
+      "assets/images/properties/rent/R04/03.webp"
+    ],
+    "type": "apartment",
+    "city": "Батуми",
+    "district": "Новый бульвар",
+    "price": 1200,
+    "currency": "USD",
+    "pricePeriod": "month",
+    "areaM2": 75,
+    "bedrooms": 1,
+    "floor": 19,
+    "totalFloors": 25,
+    "features": [
+      "sea_view",
+      "terrace",
+      "furnished",
+      "ac"
+    ],
+    "description": "Апартаменты с открытой террасой и зоной отдыха.",
+    "landAreaM2": null,
+    "rentalTerms": {
+      "minMonths": 3,
+      "depositMonths": 1,
+      "pets": "by_agreement",
+      "children": "by_agreement"
+    },
+    "source": "synthetic",
+    "availability": "unverified",
+    "isFeatured": true
+  },
+  {
+    "id": "S01",
+    "deal": "sale",
+    "title": "Инвестиционная студия",
+    "demo": true,
+    "cover": "assets/images/properties/sale/S01/01.webp",
+    "images": [
+      "assets/images/properties/sale/S01/01.webp",
+      "assets/images/properties/sale/S01/02.webp",
+      "assets/images/properties/sale/S01/03.webp"
+    ],
+    "type": "studio",
+    "city": "Батуми",
+    "district": "Новый бульвар",
+    "price": 78000,
+    "currency": "USD",
+    "pricePeriod": null,
+    "areaM2": 33,
+    "bedrooms": 0,
+    "floor": 16,
+    "totalFloors": 30,
+    "features": [
+      "sea_view",
+      "balcony",
+      "furnished",
+      "ac"
+    ],
+    "description": "Студия с готовой отделкой и кухонной зоной.",
+    "landAreaM2": null,
+    "rentalTerms": null,
+    "source": "synthetic",
+    "availability": "unverified",
+    "isFeatured": true
+  },
+  {
+    "id": "S02",
+    "deal": "sale",
+    "title": "Квартира в новостройке",
+    "demo": true,
+    "cover": "assets/images/properties/sale/S02/01.webp",
+    "images": [
+      "assets/images/properties/sale/S02/01.webp",
+      "assets/images/properties/sale/S02/02.webp",
+      "assets/images/properties/sale/S02/03.webp"
+    ],
+    "type": "apartment",
+    "city": "Батуми",
+    "district": "Новый бульвар",
+    "price": 152000,
+    "currency": "USD",
+    "pricePeriod": null,
+    "areaM2": 68,
+    "bedrooms": 2,
+    "floor": 12,
+    "totalFloors": 26,
+    "features": [
+      "sea_view",
+      "balcony",
+      "furnished",
+      "ac"
+    ],
+    "description": "Квартира с двумя спальнями, панорамными окнами и балконом.",
+    "landAreaM2": null,
+    "rentalTerms": null,
+    "source": "synthetic",
+    "availability": "unverified",
+    "isFeatured": true
+  },
+  {
+    "id": "S03",
+    "deal": "sale",
+    "title": "Панорамный пентхаус",
+    "demo": true,
+    "cover": "assets/images/properties/sale/S03/01.webp",
+    "images": [
+      "assets/images/properties/sale/S03/01.webp",
+      "assets/images/properties/sale/S03/02.webp",
+      "assets/images/properties/sale/S03/03.webp",
+      "assets/images/properties/sale/S03/04.webp"
+    ],
+    "type": "penthouse",
+    "city": "Батуми",
+    "district": "Старый Батуми",
+    "price": 295000,
+    "currency": "USD",
+    "pricePeriod": null,
+    "areaM2": 145,
+    "bedrooms": 3,
+    "floor": 22,
+    "totalFloors": 22,
+    "features": [
+      "sea_view",
+      "terrace",
+      "furnished",
+      "parking"
+    ],
+    "description": "Пентхаус с просторной гостиной и панорамными окнами.",
+    "landAreaM2": null,
+    "rentalTerms": null,
+    "source": "synthetic",
+    "availability": "unverified",
+    "isFeatured": true
+  },
+  {
+    "id": "S04",
+    "deal": "sale",
+    "title": "Частная вилла",
+    "demo": true,
+    "cover": "assets/images/properties/sale/S04/01.webp",
+    "images": [
+      "assets/images/properties/sale/S04/01.webp",
+      "assets/images/properties/sale/S04/02.webp",
+      "assets/images/properties/sale/S04/03.webp",
+      "assets/images/properties/sale/S04/04.webp",
+      "assets/images/properties/sale/S04/05.webp"
+    ],
+    "type": "villa",
+    "city": "Батуми",
+    "district": "Махинджаури",
+    "price": 420000,
+    "currency": "USD",
+    "pricePeriod": null,
+    "areaM2": 220,
+    "bedrooms": 4,
+    "floor": null,
+    "totalFloors": 2,
+    "features": [
+      "garden",
+      "pool",
+      "terrace",
+      "parking"
+    ],
+    "description": "Двухэтажная вилла с садом и открытым бассейном.",
+    "landAreaM2": 600,
+    "rentalTerms": null,
+    "source": "synthetic",
+    "availability": "unverified",
+    "isFeatured": true
+  }
+]

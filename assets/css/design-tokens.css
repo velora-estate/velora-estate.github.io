@@ -1,0 +1,81 @@
+/* VELORA Estate — canonical design tokens, v1.0. Load Manrope and Cormorant Garamond separately. */
+:root {
+  color-scheme: light;
+  --color-bg: #F5F3EE;
+  --color-text: #20241F;
+  --color-primary: #59634D;
+  --color-secondary: #E9E7DF;
+  --color-surface: #FFFFFF;
+  --color-muted: #65695F;
+  --color-border: #D3D3C9;
+  --color-primary-hover: #47513D;
+  --color-primary-active: #394332;
+  --color-on-primary: #FFFFFF;
+  --color-error: #B42332;
+  --color-success: #2E6B3B;
+  --color-warning: #80520C;
+  --color-focus: #59634D;
+  --color-footer: #20241F;
+  --color-on-footer: #F5F3EE;
+  --font-body: 'Manrope', Arial, sans-serif;
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-h3: 24px;
+  --text-h2: clamp(32px, 4vw, 48px);
+  --text-h1: clamp(38px, 5vw, 72px);
+  --leading-body: 1.55;
+  --leading-heading: 1.05;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-sheet: 20px;
+  --radius-pill: 999px;
+  --shadow-card: 0 3px 16px rgb(32 36 31 / 6%);
+  --shadow-panel: 0 8px 28px rgb(32 36 31 / 12%);
+  --container-max: 1320px;
+  --container-gutter: 32px;
+  --grid-columns: 12;
+  --grid-gap: 24px;
+  --catalog-columns: 4;
+  --section-space: 64px;
+  --header-height: 76px;
+  --control-height: 48px;
+  --touch-target: 44px;
+  --icon-size: 24px;
+  --icon-stroke: 1.7;
+  --photo-ratio: 16 / 9;
+  --duration-fast: 150ms;
+  --duration-normal: 220ms;
+  --ease-ui: cubic-bezier(.2,.65,.3,1);
+  --z-header: 20;
+  --z-overlay: 50;
+  --z-sheet: 60;
+  --z-toast: 80;
+}
+@media (max-width: 1199px) {
+  :root { --grid-columns: 8; --container-gutter: 24px; --grid-gap: 20px; --catalog-columns: 3; }
+}
+@media (max-width: 767px) {
+  :root { --grid-columns: 4; --container-gutter: 16px; --grid-gap: 12px; --catalog-columns: 1; --section-space: 40px; --header-height: 64px; --text-h3: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --duration-fast: 0ms; --duration-normal: 0ms; }
+}
