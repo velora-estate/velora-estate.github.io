@@ -67,3 +67,15 @@
 .property-similar .v2-card-facts{margin-bottom:8px}
 .property-similar .v2-card-bottom{padding-top:8px}
 }
+
+/* Desktop detail balance */
+@media(min-width:1024px){
+.property-facts-v2{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));justify-content:start;gap:12px}
+.property-facts-v2>div{justify-content:start}
+.property-features{grid-template-columns:repeat(2,minmax(0,220px));justify-content:start;gap:12px 24px}
+#property-map{height:310px}
+.property-content>.property-location-section{align-self:stretch;display:flex;flex-direction:column}
+.property-location-section>.home-text-link{align-self:flex-start}
+.property-content>#property-terms-section:not([hidden]){align-self:stretch}
+#property-view:not(:has(#property-terms-section:not([hidden]))) .property-content>.property-section:nth-child(2){align-self:stretch;grid-row:5 / 7}
+}
