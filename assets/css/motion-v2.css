@@ -1,11 +1,12 @@
-/* Restrained motion; prepare offscreen, never reset visible content. */
+/* VELORA motion: prepare offscreen, reveal once without layout movement. */
 @media (hover:hover) and (pointer:fine) and (min-width:1024px) and (prefers-reduced-motion:no-preference){
 .home-category,.v2-card-photo{overflow:hidden}
 .home-category img,.v2-card-photo img{transition:transform 650ms cubic-bezier(.2,.65,.3,1)}
 .home-category:hover img,.v2-card-photo:hover img{transform:scale(1.045)}
 }
 @media(prefers-reduced-motion:no-preference){
-.velora-motion-pending{opacity:0.55;transition:opacity 850ms ease-out}
-.velora-motion-pending.velora-motion-visible,.velora-motion-pending:focus-within{opacity:1}
+.velora-motion-pending{opacity:0.12;transition:none}
+.velora-motion-pending.velora-motion-visible{opacity:1;transition:opacity 1050ms cubic-bezier(.22,.61,.36,1)}
+.velora-motion-pending:focus-within{opacity:1;transition:none}
 }
 @media(prefers-reduced-motion:reduce){.velora-motion-pending{opacity:1!important;transition:none!important}}
