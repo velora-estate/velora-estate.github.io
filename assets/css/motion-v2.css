@@ -1,12 +1,11 @@
-/* VELORA: restrained motion, no layout changes. */
-@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+/* Restrained motion; prepare offscreen, never reset visible content. */
+@media (hover:hover) and (pointer:fine) and (min-width:1024px) and (prefers-reduced-motion:no-preference){
 .home-category,.v2-card-photo{overflow:hidden}
 .home-category img,.v2-card-photo img{transition:transform 650ms cubic-bezier(.2,.65,.3,1)}
 .home-category:hover img,.v2-card-photo:hover img{transform:scale(1.045)}
 }
-@media (prefers-reduced-motion:no-preference){
-@keyframes velora-reveal{from{opacity:.35;translate:0 12px}to{opacity:1;translate:0 0}}
-.velora-reveal{animation:velora-reveal 680ms cubic-bezier(.2,.65,.3,1) both}
-.velora-reveal:focus-within{animation:none}
+@media(prefers-reduced-motion:no-preference){
+.velora-motion-pending{opacity:0.55;transition:opacity 850ms ease-out}
+.velora-motion-pending.velora-motion-visible,.velora-motion-pending:focus-within{opacity:1}
 }
-@media(prefers-reduced-motion:reduce){.velora-reveal{animation:none!important}}
+@media(prefers-reduced-motion:reduce){.velora-motion-pending{opacity:1!important;transition:none!important}}

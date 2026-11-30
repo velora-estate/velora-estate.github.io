@@ -1,10 +1,9 @@
 (()=>{'use strict';
 if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-const selector='.home-section-head,.home-category,.home-listing-grid .v2-property-card,.home-city-grid>img,.home-city-grid>div,.home-contacts>div,.about-intro,.about-stories>article,.about-end>.wrap,.catalog-grid-v2 .v2-property-card,.favorites-v2-grid .v2-property-card,.property-content>.property-section:not(.property-location-section),.property-similar .v2-property-card,.property-similar>.home-section-head';
+const selector='.home-section-head,.home-city-grid>div,.home-contacts>div,.about-intro,.about-stories>article>div,.about-end>.wrap,.property-similar>.home-section-head';
 const seen=new WeakSet();
-const observer=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;observer.unobserve(e.target);if(e.target.getBoundingClientRect().bottom<=0)continue;e.target.classList.add('velora-reveal');e.target.addEventListener('animationend',()=>e.target.classList.remove('velora-reveal'),{once:true});}},{threshold:0.08});
-function scan(root){const nodes=[];if(root.nodeType===1&&root.matches(selector))nodes.push(root);if(root.querySelectorAll)nodes.push(...root.querySelectorAll(selector));for(const el of nodes){if(seen.has(el))continue;seen.add(el);const r=el.getBoundingClientRect();if(r.height&&r.top>=innerHeight-8)observer.observe(el);}}
-scan(document);
-new MutationObserver(records=>{for(const record of records)for(const node of record.addedNodes)if(node.nodeType===1)scan(node);}).observe(document.body,{childList:true,subtree:true});
-document.addEventListener('velora:property-ready',()=>{document.querySelectorAll('.property-content>.property-section:not(.property-location-section),.property-similar>.home-section-head').forEach(el=>{if(el.getBoundingClientRect().top>=innerHeight-8)observer.observe(el);});});
+const observer=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;observer.unobserve(e.target);e.target.classList.add('velora-motion-visible');}},{rootMargin:'0px 0px 110px 0px',threshold:0});
+function scan(){for(const el of document.querySelectorAll(selector)){if(seen.has(el))continue;const r=el.getBoundingClientRect();if(!r.height)continue;seen.add(el);if(r.top<innerHeight+180)continue;el.classList.add('velora-motion-pending');observer.observe(el);}}
+scan();window.addEventListener('load',scan,{once:true});document.addEventListener('velora:property-ready',scan,{once:true});
+window.addEventListener('pageshow',e=>{if(e.persisted){observer.disconnect();document.querySelectorAll('.velora-motion-pending').forEach(el=>el.classList.add('velora-motion-visible'));}});
 })();
